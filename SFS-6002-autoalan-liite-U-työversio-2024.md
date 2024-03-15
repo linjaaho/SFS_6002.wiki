@@ -13,11 +13,11 @@ Sähköajoneuvojen korjaaminen ei ole maallikkotyötä vaan ammattitaitoa vaativ
 Tämä liite käsittelee sähköajoneuvojen korjaamisen työturvallisuutta. Koska sähköajoneuvoja käytetään liikenteessä, myös työn lopputuloksen turvallisuus tulee varmistaa huolehtimalla riittävästä laadunvalvonnasta ja tekijöiden ammattitaidosta ja ohjeistuksesta sekä siitä, että käytössä on asianmukaiset työkalut ja tilat.
 
 ## U.2 Kilvet ja ohjeet
-Mikäli sähköajoneuvossa tehdään sähkötyötä, on ajoneuvo merkittävä selkeästi vaarallisesta jännitteestä kertovalla varoituskilvellä, joka sijoitetaan näkyvään paikkaan esimerkiksi ajoneuvon katolle. Mikäli tilassa liikkuu myös henkilöitä, jotka eivät ole sähköajoneuvotöiden ammattilaisia, suositellaan korjattavien ajoneuvojen merkitsemistä lippusiimalla tai vastaavalla tavalla.
+Mikäli sähköajoneuvossa tehdään sähkötyötä, on ajoneuvo merkittävä selkeästi esimerkiksi vaarallisesta jännitteestä kertovalla varoituskilvellä, joka sijoitetaan näkyvään paikkaan esimerkiksi ajoneuvon katolle. Mikäli tilassa liikkuu myös henkilöitä, jotka eivät ole sähköajoneuvotöiden ammattilaisia, suositellaan korjattavien ajoneuvojen merkitsemistä lippusiimalla tai vastaavalla tavalla.
 
 Korjaamotila ja työntekijöiden sosiaalitila on varustettava ensiapuohjetaululla. Korjaamotilan kaikki henkilökulkutiet on varustettava vaarallisesta jännitteestä varoittavilla kilvillä sekä pääsy asiattomilta kielletty -maininnalla.
 
-Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, jota valmistajan mukaan ei voi korjata, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä.
+Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, johon valmistajalla ei ole korjausohjetta, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä.
 
 Ohjeita laadittaessa on huomioitava tehtävien toimenpiteiden tosiasialliset riskit. Odotettavissa olevista vaaratilanteista, kuten korkeajännitekaapelin kytkemisestä väärien liitinten väliin aiheutuvasta oikosulusta, tulee ohjeissa varoittaa erikseen ja työ tulee suunnitella niin, että työntekijän virheellisen toiminnan aiheuttama riski on hyväksyttävällä tasolla.
 
@@ -32,7 +32,7 @@ Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähk
 ## U.3 Henkilöstön koulutus
 Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
 
-Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään voidaan saavuttaa esimerkiksi ajoneuvovalmistajan koulutusohjelmalla tai itse ajoneuvoon ja sen valmistajan ohjeisiin ja muihin asiakirjoihin perehtymällä. Kokeneen sähköajoneuvomekaanikon tapauksessa perehtyminen voidaan suorittaa työn edetessä, edellyttäen että työntekijällä on käytettävissään ajoneuvon korjausohjeet ja muu tarpeellinen dokumentaatio. Olennaista on, että työn suorittajan tiedot ja taidot tosiasiallisesti täyttävät lain vaatimukset. Vastuu siitä, että työntekijällä on riittävä osaaminen turvalliseen työskentelyyn, on työturvallisuuslain mukaan työnantajalla.
+Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään voidaan saavuttaa esimerkiksi ajoneuvovalmistajan koulutusohjelmalla. Kokeneen sähköajoneuvoammattilaisen tapauksessa perehtyminen voidaan suorittaa työn edetessä, edellyttäen että työntekijällä on käytettävissään ajoneuvon korjausohjeet ja muu tarpeellinen dokumentaatio. Olennaista on, että työn suorittajan tiedot ja taidot tosiasiallisesti täyttävät lain vaatimukset. Vastuu siitä, että työntekijällä on riittävä osaaminen turvalliseen työskentelyyn, on työturvallisuuslain mukaan työnantajalla.
 
 Ne korjaamohallissa työskentelevät, jotka eivät osallistu sähköajoneuvojen huolto- ja korjaustöihin, eivät tarvitse varsinaista sähkötyöturvallisuuskoulutusta. Heille riittää perehdytys sähkön vaaroihin ja toimintaan onnettomuustilanteessa.
 
@@ -44,7 +44,7 @@ Koulutuksissa on kerrottava oikeiden toimintamenettelyjen perustelut sekä se, m
 
 Työssä, johon liittyy sähköiskun tai valokaaren vaara, on käytettävä riittäviä henkilönsuojaimia. Kellot, korut ja vastaavat oikosulkuvaaran aiheuttavat esineet tulee poistaa työskentelyn ajaksi. Ajoakun sisäisissä korjaustöissä ja kolariajoneuvon akun käsittelyssä vähimmäisvaatimus on käyttää kohdan 4.6 mukaista tulelta ja kuumuudelta suojaavaa vaatetusta ja kasvosuojainta. Tarvittaessa tulee käyttää IEC 61482-2:n mukaista, valmistajan ohjeen mukaista tai muuten riittävää valokaarisuojavarustusta. Mikäli valmistaja ei ilmoita valokaarienergiaa, se voidaan arvioida. Ohjeita tasavirtavalokaarienergian laskennasta ja suuriin akkuihin liittyvistä vaaroista on kirjattu Liitteeseen T.
 
-Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan poiketa painavasta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni tai kyseessä on yhden hengen yritys.
+Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni tai kyseessä on yhden hengen yritys.
 
 Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys ja henkilöstö on koulutettava toimimaan onnettomuustilanteessa, kuten
 * akun tai sen osan lämpöryntäyksessä
