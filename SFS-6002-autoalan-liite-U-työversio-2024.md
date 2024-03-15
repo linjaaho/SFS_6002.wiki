@@ -8,7 +8,7 @@ Sähköajoneuvoissa käytetään yleisesti termiä matalajännite (en low voltag
 
 Sähköturvallisuuslain mukaan tieliikennekäyttöön soveltuvan sähköajoneuvon voimajärjestelmän sähkötöissä ei vaadita sähkötöiden johtajaa, jos työn suorittaja on riittävästi perehtynyt tai perehdytetty kyseisen ajoneuvomallin sähköjärjestelmään ja sähkön vaaroihin. Työn tekijän on tällöin huolehdittava työnaikaisesta sähköturvallisuudesta, ks. asetus sähkötyöstä ja käyttötyöstä (1435/2016).
 
-Sähköajoneuvojen korjaaminen ei ole maallikkotyötä vaan ammattitaitoa vaativaa työtä. Pelkkä sähkötyöturvallisuuskoulutus ei riitä perehdytykseksi sähköajoneuvojen korjaamiseen, vaan työn suorittajalla on oltava riittävät tiedot sähköajoneuvotekniikasta, sähköopista sekä lain vaatima riittävä perehtyneisyys kyseisen ajoneuvomallin sähköjärjestelmään.
+Sähköajoneuvojen korjaaminen ei ole maallikkotyötä vaan ammattitaitoa vaativaa työtä. Pelkkä sähkötyöturvallisuuskoulutus ei riitä perehdytykseksi sähköajoneuvojen korjaamiseen, vaan työn suorittajalla on oltava riittävät tiedot sähköajoneuvotekniikasta, sähköopista sekä lain vaatima riittävä perehtyneisyys kyseisen ajoneuvomallin sähköjärjestelmään. Tiedot voivat perustua esimerkiksi ajoneuvovalmistajan merkki- tai järjestelmäkohtaiseen koulutusohjelmaan ja alan ammattitutkintoon tai täydennyskoulutukseen, jossa käsitellään sähkötekniikkaa ja sähköajoneuvotekniikkaa yleisellä tasolla.
 
 Sähköturvallisuuslain 56 §:ssä säädetty poikkeus koskee ajoneuvon sähköistä ajovoimajärjestelmää latausjärjestelmineen sekä siihen kiinteästi liitettyjä laitteistoja, kuten jätepakkaria tai kuormatilan lämmitys- ja ilmastointijärjestelmää.
 
@@ -16,14 +16,14 @@ Mikäli ajoneuvossa on sähköverkko, jonka jännite on yli 120 V tasajännitett
 
 Sisätilalämmittimelle tarkoitetun pistorasian ja moottorinlämmittimen asennus valmistajan ohjeen mukaan katsotaan 56 § 2. momentin kohdan 1 mukaiseksi maallikkotyöksi.
 
-Tämä liite käsittelee sähköajoneuvojen korjaamisen työturvallisuutta. Koska sähköajoneuvoja käytetään liikenteessä, myös työn lopputuloksen turvallisuus tulee varmistaa huolehtimalla riittävästä laadunvalvonnasta ja tekijöiden ammattitaidosta ja ohjeistuksesta sekä siitä, että käytössä on asianmukaiset työkalut ja tilat.
+Tämä liite käsittelee sähköajoneuvojen korjaamisen työturvallisuutta. Koska sähköajoneuvoja käytetään liikenteessä, myös työn lopputuloksen turvallisuus tulee varmistaa huolehtimalla riittävästä laadunvalvonnasta ja tekijöiden ammattitaidosta, ohjeistuksesta ja koulutuksesta sekä siitä, että käytössä on asianmukaiset työkalut ja tilat.
 
 ## U.2 Kilvet ja ohjeet
 Mikäli sähköajoneuvossa tehdään sähkötyötä, on ajoneuvo merkittävä selkeästi esimerkiksi vaarallisesta jännitteestä kertovalla varoituskilvellä, joka sijoitetaan näkyvään paikkaan esimerkiksi ajoneuvon katolle. Mikäli tilassa liikkuu myös henkilöitä, jotka eivät ole sähköajoneuvotöiden ammattilaisia, suositellaan korjattavien ajoneuvojen merkitsemistä lippusiimalla tai vastaavalla tavalla.
 
 Korjaamotila ja työntekijöiden sosiaalitila on varustettava ensiapuohjetaululla. Korjaamotilan kaikki henkilökulkutiet on varustettava vaarallisesta jännitteestä varoittavilla kilvillä sekä pääsy asiattomilta kielletty -maininnalla.
 
-Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, johon valmistajalla ei ole korjausohjetta, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä.
+Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, johon valmistajalla ei ole korjausohjetta tai otetaan käyttöön korjausmenetelmä, joka on erilainen kuin valmistajan ohjeistama korjausmenetelmä, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä, koska valmistajan ohjeistamattomissa korjauksissa vastuu on korjauksen tekijällä. Ohjeen laatijalla on oltava riittävän syvällinen tekninen ymmärrys järjestelmän toiminnasta, sitä koskevista viranomaismääräyksistä ja standardeista sekä riskienhallinnasta.
 
 Ohjeita laadittaessa on huomioitava tehtävien toimenpiteiden tosiasialliset riskit. Odotettavissa olevista vaaratilanteista, kuten korkeajännitekaapelin kytkemisestä väärien liitinten väliin aiheutuvasta oikosulusta, tulee ohjeissa varoittaa erikseen ja työ tulee suunnitella niin, että työntekijän virheellisen toiminnan aiheuttama riski on hyväksyttävällä tasolla.
 
@@ -38,7 +38,7 @@ Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähk
 ## U.3 Henkilöstön koulutus
 Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
 
-Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään voidaan saavuttaa esimerkiksi ajoneuvovalmistajan koulutusohjelmalla. Kokeneen sähköajoneuvoammattilaisen tapauksessa perehtyminen voidaan suorittaa työn edetessä, edellyttäen että työntekijällä on käytettävissään ajoneuvon korjausohjeet ja muu tarpeellinen dokumentaatio. Olennaista on, että työn suorittajan tiedot ja taidot tosiasiallisesti täyttävät lain vaatimukset. Vastuu siitä, että työntekijällä on riittävä osaaminen turvalliseen työskentelyyn, on työturvallisuuslain mukaan työnantajalla.
+Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään voidaan saavuttaa esimerkiksi ajoneuvovalmistajan koulutusohjelmalla. Olennaista on, että työn suorittajan tiedot ja taidot tosiasiallisesti täyttävät lain vaatimukset. Riittävän kokeneen, esimerkiksi useita vuosia eri merkkien korkeajännitejärjestelmiä korjanneen sähköajoneuvoammattilaisen tapauksessa perehtyminen voidaan suorittaa työn edetessä, edellyttäen että työntekijällä on käytettävissään ajoneuvon korjausohjeet ja muu tarpeellinen dokumentaatio. Vastuu siitä, että työntekijällä on riittävä osaaminen turvalliseen työskentelyyn, on työturvallisuuslain mukaan työnantajalla.
 
 Ne korjaamohallissa työskentelevät, jotka eivät osallistu sähköajoneuvojen huolto- ja korjaustöihin, eivät tarvitse varsinaista sähkötyöturvallisuuskoulutusta. Heille riittää perehdytys sähkön vaaroihin ja toimintaan onnettomuustilanteessa.
 
