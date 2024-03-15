@@ -10,6 +10,12 @@ Sähköturvallisuuslain mukaan tieliikennekäyttöön soveltuvan sähköajoneuvo
 
 Sähköajoneuvojen korjaaminen ei ole maallikkotyötä vaan ammattitaitoa vaativaa työtä. Pelkkä sähkötyöturvallisuuskoulutus ei riitä perehdytykseksi sähköajoneuvojen korjaamiseen, vaan työn suorittajalla on oltava riittävät tiedot sähköajoneuvotekniikasta, sähköopista sekä lain vaatima riittävä perehtyneisyys kyseisen ajoneuvomallin sähköjärjestelmään.
 
+Sähköturvallisuuslain 56 §:ssä säädetty poikkeus koskee ajoneuvon sähköistä ajovoimajärjestelmää latausjärjestelmineen sekä siihen kiinteästi liitettyjä laitteistoja, kuten jätepakkaria tai kuormatilan lämmitys- ja ilmastointijärjestelmää.
+
+Mikäli ajoneuvossa on sähköverkko, jonka jännite on yli 120 V tasajännitettä tai 50 V vaihtojännitettä ja johon tavallinen käyttäjä voi kytkeä sähkölaitteita tai ulkopuolisen sähkönsyötön, sovelletaan sen rakentamiseen ja korjaamiseen normaaleja sähköturvallisuuslain 56 §:n pätevyysvaatimuksia. Tällaisia laitteistoja ovat esimerkiksi standardin SFS 6000-7-721 mukaiset matkailuautojen ja -vaunujen 230 V sähköjärjestelmät ja lähetysajoneuvojen ja vastaavien ajoneuvojen 230 V / 400 V sähköjärjestelmät.
+
+Sisätilalämmittimelle tarkoitetun pistorasian ja moottorinlämmittimen asennus valmistajan ohjeen mukaan katsotaan 56 § 2. momentin kohdan 1 mukaiseksi maallikkotyöksi.
+
 Tämä liite käsittelee sähköajoneuvojen korjaamisen työturvallisuutta. Koska sähköajoneuvoja käytetään liikenteessä, myös työn lopputuloksen turvallisuus tulee varmistaa huolehtimalla riittävästä laadunvalvonnasta ja tekijöiden ammattitaidosta ja ohjeistuksesta sekä siitä, että käytössä on asianmukaiset työkalut ja tilat.
 
 ## U.2 Kilvet ja ohjeet
