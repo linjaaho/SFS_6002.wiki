@@ -23,11 +23,11 @@ Mikäli sähköajoneuvossa tehdään sähkötyötä, on ajoneuvo merkittävä se
 
 Korjaamotila ja työntekijöiden sosiaalitila on varustettava ensiapuohjetaululla. Korjaamotilan kaikki henkilökulkutiet on varustettava vaarallisesta jännitteestä varoittavilla kilvillä sekä pääsy asiattomilta kielletty -maininnalla.
 
-Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, johon valmistajalla ei ole korjausohjetta tai otetaan käyttöön korjausmenetelmä, joka on erilainen kuin valmistajan ohjeistama korjausmenetelmä, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä, koska valmistajan ohjeistamattomissa korjauksissa vastuu on korjauksen tekijällä. Ohjeen laatijalla on oltava riittävän syvällinen tekninen ymmärrys järjestelmän toiminnasta, sitä koskevista viranomaismääräyksistä ja standardeista sekä riskienhallinnasta.
+Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä aina oltava käytettävissä ajoneuvomallikohtaiset huolto/korjausohjeet, jotka sisältävät ohjeet ajoneuvon jännitteettömäksi tekemiseksi ja jännitteettömyyden toteamiseksi. Ohjeiden tulee olla valmistajan tai riittävän ammattitaidon omaavan asiantuntijan laatimat. Mikäli ohjeessa ohjeistetaan sellaisen vian korjaaminen, johon valmistajalla ei ole korjausohjetta tai otetaan käyttöön korjausmenetelmä, joka on erilainen kuin valmistajan ohjeistama korjausmenetelmä, tulee korjaukselle ja ohjeelle suorittaa riittävä riskienarviointi esimerkiksi julkaisussa SFS‑EN IEC 31010 kuvatulla soveltuvalla menetelmällä, koska valmistajan ohjeistamattomissa korjauksissa vastuu on korjauksen tekijällä. Ohjeen laatijalla on oltava riittävän syvällinen tekninen ymmärrys järjestelmän toiminnasta, sitä koskevista viranomaismääräyksistä ja standardeista sekä riskienhallinnasta.
 
 Ohjeita laadittaessa on huomioitava tehtävien toimenpiteiden tosiasialliset riskit. Odotettavissa olevista vaaratilanteista, kuten korkeajännitekaapelin kytkemisestä väärien liitinten väliin aiheutuvasta oikosulusta, tulee ohjeissa varoittaa erikseen ja työ tulee suunnitella niin, että työntekijän virheellisen toiminnan aiheuttama riski on hyväksyttävällä tasolla.
 
-Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai vastaavan syyn seurauksena. Tilanteen käsittelyyn tulee olla kirjallinen ohje ja toimintaa vaaratilanteessa on myös harjoiteltava säännöllisesti.
+Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai vastaavan syyn seurauksena. Tilanteen käsittelyyn tulee olla kirjallinen ohje ja toimintaa vaaratilanteessa on myös harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
 
 Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähkötyöturvallisuus sähköajoneuvojen korjaustöissä varmistetaan, sisältäen vähintään:
 * ohjeet turvalliseen työskentelyyn ja henkilönsuojainten valintaan
@@ -50,11 +50,19 @@ Koulutuksissa on kerrottava oikeiden toimintamenettelyjen perustelut sekä se, m
 
 Työssä, johon liittyy sähköiskun tai valokaaren vaara, on käytettävä riittäviä henkilönsuojaimia. Kellot, korut ja vastaavat oikosulkuvaaran aiheuttavat esineet tulee poistaa työskentelyn ajaksi. Ajoakun sisäisissä korjaustöissä ja kolariajoneuvon akun käsittelyssä vähimmäisvaatimus on käyttää kohdan 4.6 mukaista tulelta ja kuumuudelta suojaavaa vaatetusta ja kasvosuojainta. Tarvittaessa tulee käyttää IEC 61482-2:n mukaista, valmistajan ohjeen mukaista tai muuten riittävää valokaarisuojavarustusta. Mikäli valmistaja ei ilmoita valokaarienergiaa, se voidaan arvioida. Ohjeita tasavirtavalokaarienergian laskennasta ja suuriin akkuihin liittyvistä vaaroista on kirjattu Liitteeseen T.
 
-Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni tai kyseessä on yhden hengen yritys.
+Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara on akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni tai kyseessä on yhden hengen yritys.
 
 Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys ja henkilöstö on koulutettava toimimaan onnettomuustilanteessa, kuten
 * akun tai sen osan lämpöryntäyksessä
 * sähköiskutapaturmassa
 * valokaaritapaturmassa
 
-Toimintaa onnettomuustilanteessa on harjoiteltava säännöllisesti.
+Toimintaa onnettomuustilanteessa on harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
+
+## U.5 Muuta huomioitavaa
+
+Olennaisilta osin vastaavansisältöinen ulkomailla saatu koulutus rinnastetaan SFS 6002 -standardin mukaiseen sähkötyöturvallisuus- ja jännitetyökoulutukseen. Olennaista on, että työn suorittajalla on riittävä tietotaito sähköisten vaarojen välttämiseen. Sähköajoneuvojen sähkötyöturvallisuutta käsitellään laajasti esimerkiksi seuraavissa julkaisuissa:
+* ASE: Electrified Propulsion Vehicles (xEV) High-Voltage Electrical Safety Standards (Yhdysvallat)
+* DGUV Information 209-093: Training for work on vehicles with high voltage systems (Saksa)
+* NEN 9140: Safe working on e-vehicles (Alankomaat)
+* Branschstandard: Säker hantering av högvoltssystem i elfordon (Ruotsi)
