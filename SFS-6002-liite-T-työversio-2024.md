@@ -36,11 +36,11 @@ Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työs
 Kaikissa akkutöissä on olemassa pieni riski: esimerkiksi auton 12 V lyijyakun oikosulkeminen voi aiheuttaa palovamman ja akun räjähdyksen happoroiskeineen tai 3,7 V litiumioniakun mekaaninen vaurioittaminen tulipalon.
 
 Ennen työn aloittamista on tunnettava akun rakenne ja sähköiset ominaisuudet ja arvioitava työhön liittyvät riskit. Arvioinnissa ja työn suunnittelussa on otettava huomioon ainakin:
-•	Akun rakenteeseen liittyvät vaarat: kuinka lähellä eri potentiaalissa olevat johtavat osat ovat toisistaan ja kuinka niiden koskettaminen toisiinsa estetään työn aikana.
-•	Onko akussa ylivirtasuoja ja onko akku mahdollista oikosulkea niin, että ylivirtasuoja ohittuu.
-•	Virhekytkennän mahdollisuudet osia vaihdettaessa: onko rakenne sellainen, että akussa on mahdollista kytkeä kennoja tai moduuleja väärin päin tai oikosulkea niitä silmukaksi.
-•	Sähköiskuvaara: mikäli johtavat eri potentiaalissa olevat osat ovat kosketettavissa samanaikaisesti, tulee työ tehdä jännitetyönä asianmukaisine suojavarusteineen.
-•	Onko riskiä mahdollista pienentää jakamalla akku osiin avaamalla sähköisiä liitoksia, jolloin suurin järjestelmässä oleva jännite pienenee.
+* Akun rakenteeseen liittyvät vaarat: kuinka lähellä eri potentiaalissa olevat johtavat osat ovat toisistaan ja kuinka niiden koskettaminen toisiinsa estetään työn aikana.
+* Onko akussa ylivirtasuoja ja onko akku mahdollista oikosulkea niin, että ylivirtasuoja ohittuu.
+* Virhekytkennän mahdollisuudet osia vaihdettaessa: onko rakenne sellainen, että akussa on mahdollista kytkeä kennoja tai moduuleja väärin päin tai oikosulkea niitä silmukaksi.
+* Sähköiskuvaara: mikäli johtavat eri potentiaalissa olevat osat ovat kosketettavissa samanaikaisesti, tulee työ tehdä jännitetyönä asianmukaisine suojavarusteineen.
+* Onko riskiä mahdollista pienentää jakamalla akku osiin avaamalla sähköisiä liitoksia, jolloin suurin järjestelmässä oleva jännite pienenee.
 
 Mikäli akku on vaurioitunut mekaanisesti niin että sen kotelon muoto on muuttunut tai on muuten syytä epäillä, että akku on voinut vaurioitua sisäisesti niin, että virtakiskot tai kaapelit ovat vaurioituneet ja/tai liikkuneet niin että akussa on oikosulun tai sähköiskun vaara, tulee akkua käsitellä kuten jännitteistä työkohdetta.
 
