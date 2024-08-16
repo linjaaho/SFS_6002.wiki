@@ -23,9 +23,11 @@ Tasasähköliittimiä ja -liitoksia ei tule avata eikä sulkea niin, että kytke
 
 # T.2 Työt aurinkosähköjärjestelmän tasasähköosassa
 
-Aurinkopaneeli tuottaa jännitteen aina kun siihen osuu valoa, mikä on otettava huomioon työskenneltäessä.
+Aurinkopaneeli tuottaa jännitteen aina kun siihen osuu valoa, mikä on otettava huomioon työskenneltäessä. Kaikki järjestelmäkomponentit oletetaan jännitteisiksi suurimmalla tasajännitteellä, kunnes jännitteettömyys on varmistettu.
 
-Kiinteistöihin asennetuissa aurinkosähköjärjestelmissä tasasähköosan paneeliketjun tai osapaneeliston oikosulkuvirta on tyypillisesti kymmenien ampeerien suuruusluokkaa jolloin valokaarienergia on pieni. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti. Tasasähköosan ylikuormitussuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
+HUOM. Ohjeita turvalliseen työskentelyyn aurinkosähköjärjestelmässä annetaan standardin SFS-EN IEC 62446-2 liitteessä E.
+
+Pienissä aurinkosähköjärjestelmissä tasasähköosan paneeliketjun oikosulkuvirta on tyypillisesti kymmenien ampeerien suuruusluokkaa jolloin valokaarienergia on pieni. Paneeliketjujen rinnankytkentä osapaneelistoksi kasvattaa oikosulkuvirtaa. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti. Tasasähköosan ylikuormitussuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
 
 Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
 
