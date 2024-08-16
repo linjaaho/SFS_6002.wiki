@@ -17,7 +17,7 @@ Osassa tasasähköjärjestelmiä kaikkia töitä ei ole mahdollista tehdä jänn
 
 Varavoima-akustojen ja akkuenergiavarastojen oikosulkuvirta on tyypillisesti tuhansia ampeereja tai enemmänkin ja sähköauton akun oikosulkuvirta voi olla jopa yli 10 kA.
 
-Turvallisin ratkaisu on käyttää jännitteenkoetinta, joka havaitsee automaattisesti sekä tasa- että vaihtojännitteen.
+Turvallisin ratkaisu on käyttää jännitteettömyyden toteamiseen sellaista standardin SFS-EN 61243-3 mukaista jännitteenkoetinta, joka havaitsee automaattisesti sekä tasa- että vaihtojännitteen.
 
 Tasasähköliittimiä ja -liitoksia ei tule avata eikä sulkea niin, että kytkentä- tai katkaisuvalokaari voi vaurioittaa niitä.
 
@@ -27,7 +27,7 @@ Aurinkopaneeli tuottaa jännitteen aina kun siihen osuu valoa, mikä on otettava
 
 Kiinteistöihin asennetuissa aurinkosähköjärjestelmissä tasasähköosan paneeliketjun tai osapaneeliston oikosulkuvirta on tyypillisesti kymmenien ampeerien suuruusluokkaa jolloin valokaarienergia on pieni. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti. Tasasähköosan ylikuormitussuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
 
-Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Virrattomien MC4-liittimien ja vastaavien kosketussuojattujen liittimien liittämistä ja irrottamista ei pidetä jännitetyönä. 
+Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
 
 # T.3 Akkutyöt
 
