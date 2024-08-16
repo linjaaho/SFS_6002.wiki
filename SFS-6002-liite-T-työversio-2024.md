@@ -31,6 +31,8 @@ Pienissä aurinkosähköjärjestelmissä tasasähköosan paneeliketjun oikosulku
 
 Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
 
+Aurinkosähköjärjestelmän rakenne ja toiminta on selvitettävä ennen työn aloittamista. Esimerkiksi mikroinverttereihin perustuvassa järjestelmässä ei ole laajaa tasasähköosaa vaan paneelit on kytketty suoraan verkkojännitteen tuottaviin inverttereihin.
+
 # T.3 Akkutyöt
 
 Kaikissa akkutöissä on olemassa pieni riski: esimerkiksi auton 12 V lyijyakun oikosulkeminen voi aiheuttaa palovamman ja akun räjähdyksen happoroiskeineen tai 3,7 V litiumioniakun mekaaninen vaurioittaminen tulipalon.
