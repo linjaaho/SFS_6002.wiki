@@ -33,6 +33,8 @@ Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähk
 * ohjeet toiminnasta poikkeustilanteissa (sähköisku, valokaarionnettomuus, tulipalo) ja
 * dokumentaation siitä, kenellä on oikeus tehdä sähkötöitä, millaisia sähkötöitä ja mihin tuotteisiin sekä kuinka henkilöt on perehdytetty ja perehdytetään tekemään kyseisiä töitä ja kuinka heidän ammattitaitoaan ylläpidetään.
 
+HUOM. Ohjeiden laadinnassa voidaan hyödyntää esimerkiksi ajoneuvovalmistajien turvallisuusohjeita sekä julkaisuja SFS-ISO 24495-1 ja SFS-EN IEC IEEE 82079-1. 
+
 ## U.3 Henkilöstön koulutus
 Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
 
