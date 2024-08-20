@@ -29,7 +29,7 @@ HUOM. Ohjeita turvalliseen työskentelyyn aurinkosähköjärjestelmässä anneta
 
 Pienissä aurinkosähköjärjestelmissä tasasähköosan paneeliketjun oikosulkuvirta on tyypillisesti yli kymmenen ampeerin suuruusluokkaa jolloin valokaarienergia on pieni. Paneeliketjujen rinnankytkentä osapaneelistoksi kasvattaa oikosulkuvirtaa useisiin kymmeniin ampeereihin. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti. Tasasähköosan ylivirtasuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
 
-Mikäli tasasähköosan suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
+Mikäli tasasähköosakokonaisuuden suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Verkkoon kytkettävän aurinkosähköjärjestelmän rakentaminen on aina sähköalan ammattihenkilön sähkötyötä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
 
 Aurinkosähköjärjestelmän rakenne ja toiminta on selvitettävä ennen työn aloittamista. Esimerkiksi mikroinverttereihin perustuvassa järjestelmässä ei ole laajaa tasasähköosaa vaan paneelit on kytketty suoraan verkkojännitteen tuottaviin inverttereihin.
 
