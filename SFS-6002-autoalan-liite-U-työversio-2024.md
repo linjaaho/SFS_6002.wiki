@@ -50,7 +50,7 @@ Koulutuksissa on kerrottava oikeiden toimintamenettelyjen perustelut sekä se, m
 
 Työssä, johon liittyy sähköiskun tai valokaaren vaara, on käytettävä riittäviä henkilönsuojaimia. Kellot, korut ja vastaavat oikosulkuvaaran aiheuttavat esineet tulee poistaa työskentelyn ajaksi. Ajoakun sisäisissä korjaustöissä ja kolariajoneuvon akun käsittelyssä vähimmäisvaatimus on käyttää kohdan 4.6 mukaista tulelta ja kuumuudelta suojaavaa vaatetusta ja kasvosuojainta. Tarvittaessa tulee käyttää IEC 61482-2:n mukaista, valmistajan ohjeen mukaista tai muuten riittävää valokaarisuojavarustusta. Mikäli valmistaja ei ilmoita valokaarienergiaa, se voidaan arvioida. Ohjeita tasavirtavalokaarienergian laskennasta ja suuriin akkuihin liittyvistä vaaroista on kirjattu [Liitteeseen T](https://github.com/linjaaho/SFS_6002/wiki/SFS-6002-liite-T-ty%C3%B6versio-2024).
 
-Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara on akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni tai kyseessä on yhden hengen yritys.
+Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan riskienarviointiin perustuen poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara on akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni.
 
 Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys ja henkilöstö on koulutettava toimimaan onnettomuustilanteessa, kuten
 * akun tai sen osan lämpöryntäyksessä
