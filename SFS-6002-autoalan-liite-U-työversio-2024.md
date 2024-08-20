@@ -32,8 +32,8 @@ Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku l�
 Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähkötyöturvallisuus sähköajoneuvojen korjaustöissä varmistetaan, sisältäen vähintään:
 * ohjeet turvalliseen työskentelyyn ja henkilönsuojainten valintaan
 * ohjeet jännitetyöhön ja vaurioituneen ajoneuvon käsittelyyn
-* ohjeet toiminnasta poikkeustilanteissa (sähköisku, valokaarionnettomuus, tulipalo)
-* dokumentaation siitä, kenellä on oikeus tehdä sähkötöitä, millaisia sähkötöitä ja mihin tuotteisiin sekä kuinka henkilöt on perehdytetty ja perehdytetään tekemään kyseisiä töitä ja kuinka heidän ammattitaitoaan ylläpidetään
+* ohjeet toiminnasta poikkeustilanteissa (sähköisku, valokaarionnettomuus, tulipalo) ja
+* dokumentaation siitä, kenellä on oikeus tehdä sähkötöitä, millaisia sähkötöitä ja mihin tuotteisiin sekä kuinka henkilöt on perehdytetty ja perehdytetään tekemään kyseisiä töitä ja kuinka heidän ammattitaitoaan ylläpidetään.
 
 ## U.3 Henkilöstön koulutus
 Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
@@ -42,7 +42,7 @@ Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään vo
 
 Ne korjaamohallissa työskentelevät, jotka eivät osallistu sähköajoneuvojen huolto- ja korjaustöihin, eivät tarvitse varsinaista sähkötyöturvallisuuskoulutusta. Heille riittää perehdytys sähkön vaaroihin ja toimintaan onnettomuustilanteessa.
 
-Ajoakuston jännitetöihin ja muihin mahdollisiin ajoneuvon voimajärjestelmän jännitetöihin sovelletaan liitteen Y soveltuvin osin: työn suorittajan ei tarvitse olla sähköturvallisuuslain 73 § mukainen sähköalan ammattihenkilö, mutta häneltä vaaditaan 56 § mukaisen perehtyneisyyden lisäksi akkutöihin perehdyttävä jännitetyökoulutus.
+Ajoakuston jännitetöihin ja muihin mahdollisiin ajoneuvon voimajärjestelmän jännitetöihin sovelletaan liitteen Y vaatimuksia soveltuvin osin: työn suorittajan ei tarvitse olla sähköturvallisuuslain 73 § mukainen sähköalan ammattihenkilö, mutta häneltä vaaditaan 56 § mukaisen perehtyneisyyden lisäksi akkutöihin perehdyttävä jännitetyökoulutus.
 
 Koulutuksissa on kerrottava oikeiden toimintamenettelyjen perustelut sekä se, mitä ohjeiden noudattamatta jättämisestä voi seurata omalle työturvallisuudelle ja loppukäyttäjän turvallisuudelle.
 
@@ -61,7 +61,7 @@ Toimintaa onnettomuustilanteessa on harjoiteltava säännöllisesti, esimerkiksi
 
 ## U.5 Muuta huomioitavaa
 
-Olennaisilta osin vastaavansisältöinen ulkomailla saatu koulutus rinnastetaan SFS 6002 -standardin mukaiseen sähkötyöturvallisuus- ja jännitetyökoulutukseen. Olennaista on, että työn suorittajalla on riittävä tietotaito sähköisten vaarojen välttämiseen. Sähköajoneuvojen sähkötyöturvallisuutta käsitellään laajasti esimerkiksi seuraavissa julkaisuissa:
+Keskeisiltä osin vastaavansisältöinen ulkomailla saatu koulutus rinnastetaan SFS 6002 -standardin mukaiseen sähkötyöturvallisuus- ja jännitetyökoulutukseen. Olennaista on, että työn suorittajalla on riittävä tietotaito sähköisten vaarojen välttämiseen. Sähköajoneuvojen sähkötyöturvallisuutta käsitellään laajasti esimerkiksi seuraavissa julkaisuissa:
 * ASE: Electrified Propulsion Vehicles (xEV) High-Voltage Electrical Safety Standards (Yhdysvallat)
 * DGUV Information 209-093: Training for work on vehicles with high voltage systems (Saksa)
 * NEN 9140: Safe working on e-vehicles (Alankomaat)
