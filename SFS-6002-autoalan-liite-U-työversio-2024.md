@@ -27,8 +27,6 @@ Sähkö- tai hybridiajoneuvoja huollettaessa ja korjattaessa on työntekijällä
 
 Ohjeita laadittaessa on huomioitava tehtävien toimenpiteiden tosiasialliset riskit. Odotettavissa olevista vaaratilanteista, kuten korkeajännitekaapelin kytkemisestä väärien liitinten väliin aiheutuvasta oikosulusta, tulee ohjeissa varoittaa erikseen ja työ tulee suunnitella niin, että työntekijän virheellisen toiminnan aiheuttama riski on hyväksyttävällä tasolla.
 
-Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai vastaavan syyn seurauksena. Tilanteen käsittelyyn tulee olla kirjallinen ohje ja toimintaa vaaratilanteessa on myös harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
-
 Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähkötyöturvallisuus sähköajoneuvojen korjaustöissä varmistetaan, sisältäen vähintään:
 * ohjeet turvalliseen työskentelyyn ja henkilönsuojainten valintaan
 * ohjeet jännitetyöhön ja vaurioituneen ajoneuvon käsittelyyn
@@ -52,12 +50,14 @@ Työssä, johon liittyy sähköiskun tai valokaaren vaara, on käytettävä riit
 
 Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan riskienarviointiin perustuen poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara on akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni.
 
-Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys ja henkilöstö on koulutettava toimimaan onnettomuustilanteessa, kuten
-* akun tai sen osan lämpöryntäyksessä
-* sähköiskutapaturmassa
-* valokaaritapaturmassa
+Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai muun syyn seurauksena. Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys.
 
-Toimintaa onnettomuustilanteessa on harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
+Henkilöstö on koulutettava toimimaan vaara- ja onnettomuustilanteessa, kuten
+* akun tai sen osan lämpöryntäyksessä
+* sähköiskutapaturmassa ja 
+* valokaaritapaturmassa.
+
+Tilanteiden käsittelyyn tulee olla kirjallinen ohje ja toimintaa on harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
 
 ## U.5 Muuta huomioitavaa
 
