@@ -38,6 +38,8 @@ HUOM. Ohjeiden laadinnassa voidaan hyödyntää esimerkiksi ajoneuvovalmistajien
 ## U.3 Henkilöstön koulutus
 Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
 
+HUOM. Tavallisen ajoneuvon käyttäjän tehtäväksi suunnitelluissa huolto- ja ylläpitotöissä, kuten renkaiden ja tuulilasinpyyhkijöiden vaihdossa ja vastaavissa töissä, ei vaadita sähkötyöturvallisuuskoulutusta.
+
 Lain vaatima riittävä perehtyneisyys ajoneuvomallin sähköjärjestelmään voidaan saavuttaa esimerkiksi ajoneuvovalmistajan koulutusohjelmalla. Olennaista on, että työn suorittajan tiedot ja taidot tosiasiallisesti täyttävät lain vaatimukset. Riittävän kokeneen, esimerkiksi useita vuosia eri merkkien korkeajännitejärjestelmiä korjanneen sähköajoneuvoammattilaisen tapauksessa perehtyminen voidaan suorittaa työn edetessä, edellyttäen että työntekijällä on käytettävissään ajoneuvon korjausohjeet ja muu tarpeellinen dokumentaatio. Vastuu siitä, että työntekijällä on riittävä osaaminen turvalliseen työskentelyyn, on työturvallisuuslain mukaan työnantajalla.
 
 Ne korjaamohallissa työskentelevät, jotka eivät osallistu sähköajoneuvojen huolto- ja korjaustöihin, eivät tarvitse varsinaista sähkötyöturvallisuuskoulutusta. Heille riittää perehdytys sähkön vaaroihin ja toimintaan onnettomuustilanteessa.
