@@ -54,7 +54,7 @@ Työssä, johon liittyy sähköiskun tai valokaaren vaara, on käytettävä riit
 
 Ajoakun sisäiset korjaustyöt tulee normaalisti tehdä kahden hengen työryhmässä. Tästä voidaan riskienarviointiin perustuen poiketa painavasta dokumentoidusta syystä, kuten tapauksessa, jossa oikosulun tai sähköiskun vaara on akun mekaanisen rakenteen tai sähköisten ominaisuuksien takia pieni.
 
-Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai muun syyn seurauksena. Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys.
+Sähköajoneuvokorjaamolla on varauduttava tilanteeseen, jossa litiumioniakku lämpöryntää teknisen vian, virhekytkennän tai muun syyn seurauksena. Akkukorjauksia saa tehdä vain siihen soveltuvissa työtiloissa. Työtilan suunnittelussa on huomioitava mahdollinen akun lämpöryntäys ja työskentelyn puhtausvaatimukset.
 
 Henkilöstö on koulutettava toimimaan vaara- ja onnettomuustilanteessa, kuten
 * akun tai sen osan lämpöryntäyksessä
@@ -62,6 +62,8 @@ Henkilöstö on koulutettava toimimaan vaara- ja onnettomuustilanteessa, kuten
 * valokaaritapaturmassa.
 
 Tilanteiden käsittelyyn tulee olla kirjallinen ohje ja toimintaa on harjoiteltava säännöllisesti, esimerkiksi kerran vuodessa.
+
+Vaurioituneen ajoneuvon käsittelyssä on noudatettava erityistä huolellisuutta.
 
 ## U.5 Muuta huomioitavaa
 
