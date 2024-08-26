@@ -63,8 +63,8 @@ Sähköajoneuvojen akkuja tulee käsitellä niin, että akun lämpöryntäysvaar
 
 # T.5 Kondensaattorit ja vastaavat energiaa varastoivat komponentit
 
-Mikäli järjestelmässä on suuria kondensaattoreita tai superkondensaattoreita, tulee niiden varauksen purkautumista odottaa tai varaus purkaa soveltuvalla työkalulla. Jännitteettömyys on todettava ennen työn aloitusta.
+Mikäli järjestelmässä on suuria kondensaattoreita tai superkondensaattoreita, tulee niiden varauksen purkautumista odottaa tai varaus purkaa soveltuvalla työkalulla. Jännitteettömyys on todettava ennen työn aloitusta. Tarvittaessa työ tulee tehdä jännitetyönä.
 
 # Kirjallisuutta
 
-NFPA 70E 
+Tasasähkön valokaarienergian arvioimisesta on ohjeistusta julkaisuissa NFPA 70E sekä L. B. Gordon: Modeling the Dynamic Behavior of DC Arcs", IEEE Transactions on Industry Applications (2024).
