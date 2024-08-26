@@ -44,6 +44,8 @@ Ennen työn aloittamista on tunnettava akun rakenne ja sähköiset ominaisuudet 
 * Sähköiskuvaara: mikäli johtavat eri potentiaalissa olevat osat ovat kosketettavissa samanaikaisesti, tulee työ tehdä jännitetyönä asianmukaisine suojavarusteineen.
 * Onko riskiä mahdollista pienentää jakamalla akku osiin avaamalla sähköisiä liitoksia, jolloin suurin järjestelmässä oleva jännite pienenee.
 
+Akun oikosulkuvirtaa ei ole mahdollista mitata tavallisella asennustesterillä paikan päällä kuten vaihtosähköverkkojen tapauksessa voidaan. Tämän johdosta järjestelmän valmistajan tulisi ilmoittaa akuston oikosulkuvirta, valokaarienergia ja tarvittavat suojavarusteet.
+
 Mikäli akku on vaurioitunut mekaanisesti niin että sen kotelon muoto on muuttunut tai on muuten syytä epäillä, että akku on voinut vaurioitua sisäisesti niin, että virtakiskot tai kaapelit ovat vaurioituneet ja/tai liikkuneet niin että akussa on oikosulun tai sähköiskun vaara, tulee akkua käsitellä kuten jännitteistä työkohdetta.
 
 Lisäksi kolhittu, kastunut tai muuten vaurioitunut akku muodostaa tulipaloriskin.
