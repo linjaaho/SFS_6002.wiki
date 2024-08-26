@@ -55,7 +55,7 @@ Kaikissa akkutöissä, joihin liittyy lieväkin valokaarivaara, on käytettävä
 
 # T.4 Sähköajoneuvojen akkutyöt
 
-Sähköauton akun sisäisissä korjaustöissä on noudatettava ajoneuvon tai akun valmistajan työohjeita.
+Sähköauton akun sisäisissä korjaustöissä on ensisijaisesti noudatettava ajoneuvon tai akun valmistajan työohjeita. Näistä poikkeavia tai näitä täydentäviä ohjeita laadittaessa noudatetaan kohdan U.2 ohjeiden laadintaa koskevia vaatimuksia. 
 
 Mikäli sähköauton akun oikosulkuvirtaa ja valokaarienergiaa ei tunneta ja työssä on mahdollista oikosulkea akku ilman että nopea sulake katkaisee oikosulkuvirran, on valokaarivaarallisissa töissä käytettävä vähintään 50 J/cm2 (12 cal/cm2) valokaarisuoja-asua, käsineitä ja soveltuvaa kasvosuojainta, joka suojaa myös hiuksia.
 
