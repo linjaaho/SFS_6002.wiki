@@ -1,6 +1,7 @@
 # SFS 6002 Liite U Sähköajoneuvoja koskevat vaatimukset
 (kansallinen opastava)
 
+
 ## U.1 Yleistä
 Tässä liitteessä tarkoitetaan sähköajoneuvolla sähkö- tai hybridiajoneuvoa tai työkonetta, jossa on akusta tai vastaavasta energialähteestä syötettävä sähköinen ajovoimajärjestelmä, jonka nimellisjännite on yli 120 V tasajännitettä tai 50 volttia vaihtojännitettä.
 
