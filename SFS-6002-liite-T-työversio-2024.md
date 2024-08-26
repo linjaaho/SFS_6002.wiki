@@ -13,7 +13,7 @@ Tasasähkö eroaa 50 Hz vaihtosähköstä turvallisuuden kannalta muun muassa se
 * tasasähkövalokaari ei pidä yhtä voimakasta ääntä kuin vaihtosähkövalokaari
 * tasajännite on vaikeampi tai mahdoton havaita kosketuksettomilla sähkömagneettiseen kenttään perustuvilla jännitteentoteajilla 
 
-Osassa tasasähköjärjestelmiä kaikkia töitä ei ole mahdollista tehdä jännitteettömänä: esimerkiksi aurinkopaneelit tuottavat jännitteen aina kun niihin osuu heikkoakin valoa, ja toimintakuntoisissa akuissa on aina jännite. Mikäli työssä on sähköiskun tai valokaaren vaara, se tulee tehdä jännitetyönä.
+Osassa tasasähköjärjestelmiä kaikkia töitä ei ole mahdollista tehdä jännitteettömänä: esimerkiksi aurinkopaneelit tuottavat jännitteen aina kun niihin osuu heikkoakin valoa, ja toimintakuntoisissa akuissa on aina jännite. Mikäli työssä on sähköiskun tai valokaaren vaara, se tulee tehdä jännitetyönä. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti.
 
 Varavoima-akustojen ja akkuenergiavarastojen oikosulkuvirta on tyypillisesti tuhansia ampeereja tai enemmänkin ja sähköauton akun oikosulkuvirta voi olla jopa yli 10 kA.
 
@@ -27,7 +27,7 @@ Aurinkopaneeli tuottaa jännitteen aina kun siihen osuu valoa, mikä on otettava
 
 HUOM. Ohjeita turvalliseen työskentelyyn aurinkosähköjärjestelmässä annetaan standardin SFS-EN IEC 62446-2 liitteessä E.
 
-Pienissä aurinkosähköjärjestelmissä tasasähköosan paneeliketjun oikosulkuvirta on tyypillisesti yli kymmenen ampeerin suuruusluokkaa jolloin valokaarienergia on pieni. Paneeliketjujen rinnankytkentä osapaneelistoksi kasvattaa oikosulkuvirtaa useisiin kymmeniin ampeereihin. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti. Tasasähköosan ylivirtasuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
+Pienissä aurinkosähköjärjestelmissä tasasähköosan paneeliketjun oikosulkuvirta on tyypillisesti yli kymmenen ampeerin suuruusluokkaa jolloin valokaarienergia on pieni. Paneeliketjujen rinnankytkentä osapaneelistoksi kasvattaa oikosulkuvirtaa useisiin kymmeniin ampeereihin. Tasasähköosan ylivirtasuojaus on tavallisesti toteutettu mitoittamalla johdot ja liittimet kestämään suurin mahdollinen oikosulkuvirta, joten vikatapauksessa järjestelmässä voi palaa valokaari pitkäänkin, mikä aiheuttaa tulipalovaaran.
 
 Mikäli tasasähköosakokonaisuuden suurin avoimen piirin jännite on yli 120 volttia, työssä on huomioitava sähköiskun vaara ja työ tehtävä tarvittaessa jännitetyönä. Verkkoon kytkettävän aurinkosähköjärjestelmän rakentaminen on aina sähköalan ammattihenkilön sähkötyötä. Kosketussuojattujen tasasähköliittimien liittämistä ja irrottamista virrattomana ei pidetä jännitetyönä. 
 
