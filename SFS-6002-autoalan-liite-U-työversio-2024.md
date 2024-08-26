@@ -72,3 +72,5 @@ Keskeisiltä osin vastaavansisältöinen ulkomailla saatu koulutus rinnastetaan 
 * DGUV Information 209-093: Training for work on vehicles with high voltage systems (Saksa)
 * NEN 9140: Safe working on e-vehicles (Alankomaat)
 * Branschstandard: Säker hantering av högvoltssystem i elfordon (Ruotsi)
+
+Tässä liitteessä mainittujen ohjeiden ajantasaisuutta on ylläpidettävä säännöllisesti, esimerkiksi kerran vuodessa.
