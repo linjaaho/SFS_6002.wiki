@@ -36,7 +36,7 @@ Toiminnanharjoittajalla on oltava kirjallinen dokumentaatio siitä, kuinka sähk
 HUOM. Ohjeiden laadinnassa voidaan hyödyntää esimerkiksi ajoneuvovalmistajien turvallisuusohjeita sekä julkaisuja SFS-ISO 24495-1 ja SFS-EN IEC IEEE 82079-1. 
 
 ## U.3 Henkilöstön koulutus
-Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
+Hybridi- ja sähköajoneuvoja korjattaessa tämän standardin mukainen sähkötyöturvallisuuskoulutus soveltuvin osin sekä kohdan X.7 mukainen ensiapukoulutus on annettava kaikille ajoneuvon huolto- ja korjaustoimenpiteitä tekeville. 
 
 HUOM. Tavallisen ajoneuvon käyttäjän tehtäväksi suunnitelluissa huolto- ja ylläpitotöissä, kuten renkaiden ja tuulilasinpyyhkijöiden vaihdossa ja vastaavissa töissä, ei vaadita sähkötyöturvallisuuskoulutusta.
 
