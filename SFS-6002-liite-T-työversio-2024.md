@@ -15,7 +15,7 @@ Tasasähkö eroaa 50 Hz vaihtosähköstä turvallisuuden kannalta muun muassa se
 
 Osassa tasasähköjärjestelmiä kaikkia töitä ei ole mahdollista tehdä jännitteettömänä: esimerkiksi aurinkopaneelit tuottavat jännitteen aina kun niihin osuu heikkoakin valoa, ja toimintakuntoisissa akuissa on aina jännite. Mikäli työssä on sähköiskun tai valokaaren vaara, se tulee tehdä jännitetyönä. Valokaarivaara on arvioitava kohdan B.6 ja suojavarusteet valittava kohdan 4.6 mukaisesti.
 
-Varavoima-akustojen ja akkuenergiavarastojen oikosulkuvirta on tyypillisesti tuhansia ampeereja tai enemmänkin ja sähköauton akun oikosulkuvirta voi olla jopa yli 10 kA.
+Pienten akkuenergiavarastojen ja varavoima-akustojen oikosulkuvirta on tyypillisesti vähintään tuhansia ampeereja ja tehokkaan sähköauton akun tai suuren energiavarastoakuston oikosulkuvirta voi olla jopa muutamia kymmeniä tuhansia ampeereja.
 
 Turvallisin ratkaisu on käyttää jännitteettömyyden toteamiseen sellaista standardin SFS-EN 61243-3 mukaista jännitteenkoetinta, joka havaitsee automaattisesti sekä tasa- että vaihtojännitteen.
 
@@ -69,4 +69,4 @@ Mikäli järjestelmässä on suuria kondensaattoreita tai superkondensaattoreita
 
 # Kirjallisuutta
 
-Tasasähkön valokaarienergian arvioimisesta on ohjeistusta julkaisuissa NFPA 70E sekä L. B. Gordon: Modeling the Dynamic Behavior of DC Arcs", IEEE Transactions on Industry Applications (2024).
+Tasasähkön valokaarienergian arvioimisesta on ohjeistusta julkaisuissa NFPA 70E sekä L. B. Gordon: Modeling the Dynamic Behavior of DC Arcs", IEEE Transactions on Industry Applications (2024). 
